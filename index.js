@@ -27,6 +27,7 @@ mongoose
 
 
   const UserRouter = require("./routes/user.routes");
+const connectDB = require('./database/connectDB');
   app.use("/api/v1/", UserRouter);
 
   
